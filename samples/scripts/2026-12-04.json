@@ -1,0 +1,50 @@
+{
+  "day": 1,
+  "date": "2026-12-04",
+  "hook_type": "launch",
+  "lines": [
+    {
+      "role": "hook",
+      "roman": "Assalam o Alaikum! 60 din, ek laptop. Chalo shuru karte hain.",
+      "urdu": "السلام علیکم! 60 دن، ایک لیپ ٹاپ۔ چلیں شروع کرتے ہیں۔"
+    },
+    {
+      "role": "result",
+      "roman": "Kal 4 logon ne 850 rupay bheje. Ab tak 850 rupay jama hue.",
+      "urdu": "کل 4 لوگوں نے 850 روپے بھیجے۔ اب تک 850 روپے جمع ہوئے۔"
+    },
+    {
+      "role": "thanks",
+      "roman": "Sab se pehle shukriya Example1 aur Example2. Aur baqi sab ka bhi dil se shukriya.",
+      "urdu": "سب سے پہلے شکریہ ایگزیمپل ون اور ایگزیمپل ٹو۔ اور باقی سب کا بھی دل سے شکریہ۔"
+    },
+    {
+      "role": "purpose",
+      "roman": "Ye laptop mere online kaam ki shuruaat hai.",
+      "urdu": "یہ لیپ ٹاپ میرے آن لائن کام کی شروعات ہے۔"
+    },
+    {
+      "role": "goal",
+      "roman": "Aaj ka goal 1000 rupay hai.",
+      "urdu": "آج کا ہدف 1000 روپے ہے۔"
+    },
+    {
+      "role": "ask",
+      "roman": "Jo ho sake bhej do, chahe Rs 10 hi sahi. QR scan karo.",
+      "urdu": "جو ہو سکے بھیج دیں، چاہے 10 روپے ہی سہی۔ کیو آر اسکین کریں۔"
+    },
+    {
+      "role": "teaser",
+      "roman": "Kal dekhte hain ki aaj kitne log saath aate hain. Milte hain!",
+      "urdu": "کل دیکھتے ہیں کہ آج کتنے لوگ ساتھ آتے ہیں۔ ملتے ہیں!"
+    }
+  ],
+  "subtitle_roman": "Assalam o Alaikum! 60 din, ek laptop. Chalo shuru karte hain. Kal 4 logon ne 850 rupay bheje. Ab tak 850 rupay jama hue. Sab se pehle shukriya Example1 aur Example2. Aur baqi sab ka bhi dil se shukriya. Ye laptop mere online kaam ki shuruaat hai. Aaj ka goal 1000 rupay hai. Jo ho sake bhej do, chahe Rs 10 hi sahi. QR scan karo. Kal dekhte hain ki aaj kitne log saath aate hain. Milte hain!",
+  "voice_urdu_script": "السلام علیکم! 60 دن، ایک لیپ ٹاپ۔ چلیں شروع کرتے ہیں۔ کل 4 لوگوں نے 850 روپے بھیجے۔ اب تک 850 روپے جمع ہوئے۔ سب سے پہلے شکریہ ایگزیمپل ون اور ایگزیمپل ٹو۔ اور باقی سب کا بھی دل سے شکریہ۔ یہ لیپ ٹاپ میرے آن لائن کام کی شروعات ہے۔ آج کا ہدف 1000 روپے ہے۔ جو ہو سکے بھیج دیں، چاہے 10 روپے ہی سہی۔ کیو آر اسکین کریں۔ کل دیکھتے ہیں کہ آج کتنے لوگ ساتھ آتے ہیں۔ ملتے ہیں!",
+  "received_yesterday_total": 850,
+  "today_goal": 1000,
+  "thanked_names": [
+    "Example1",
+    "Example2"
+  ]
+}
