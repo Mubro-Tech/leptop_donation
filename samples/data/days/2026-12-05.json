@@ -1,0 +1,34 @@
+{
+  "_note": "EXAMPLE ONLY",
+  "day": 2,
+  "date": "2026-12-05",
+  "currency": "PKR",
+  "today_goal": 1000,
+  "donors": [
+    {
+      "first_name": "Example1",
+      "amount": 100,
+      "consent": true
+    },
+    {
+      "first_name": "Example3",
+      "amount": 300,
+      "consent": true
+    },
+    {
+      "first_name": "Example4",
+      "amount": 50,
+      "consent": true
+    },
+    {
+      "first_name": "Example2",
+      "amount": 20,
+      "consent": true
+    },
+    {
+      "first_name": "Anonymous",
+      "amount": 40,
+      "consent": false
+    }
+  ]
+}
