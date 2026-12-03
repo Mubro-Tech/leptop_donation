@@ -1,0 +1,47 @@
+{
+  "day": 5,
+  "date": "2026-12-08",
+  "hook_type": "milestone",
+  "lines": [
+    {
+      "role": "hook",
+      "roman": "Sirf 140 rupay aur, aur 4000 poore ho jayenge!",
+      "urdu": "صرف 140 روپے اور، اور 4000 پورے ہو جائیں گے!"
+    },
+    {
+      "role": "result",
+      "roman": "Kal koi payment nahi aayi. Ab tak 3860 rupay jama hain.",
+      "urdu": "کل کوئی ادائیگی نہیں آئی۔ اب تک 3860 روپے جمع ہیں۔"
+    },
+    {
+      "role": "thanks",
+      "roman": "Aaj shukriya un sab ka jo saath hain. Aap ki dua hi bohat hai.",
+      "urdu": "آج شکریہ ان سب کا جو ساتھ ہیں۔ آپ کی دعا ہی بہت ہے۔"
+    },
+    {
+      "role": "purpose",
+      "roman": "Ye laptop mere online kaam ki shuruaat hai.",
+      "urdu": "یہ لیپ ٹاپ میرے آن لائن کام کی شروعات ہے۔"
+    },
+    {
+      "role": "goal",
+      "roman": "Aaj ka goal 1500 rupay hai.",
+      "urdu": "آج کا ہدف 1500 روپے ہے۔"
+    },
+    {
+      "role": "ask",
+      "roman": "Jo ho sake bhej do, chahe Rs 10 hi sahi. QR scan karo.",
+      "urdu": "جو ہو سکے بھیج دیں، چاہے 10 روپے ہی سہی۔ کیو آر اسکین کریں۔"
+    },
+    {
+      "role": "teaser",
+      "roman": "Kal dekhte hain ki aaj kitne log saath aate hain. Milte hain!",
+      "urdu": "کل دیکھتے ہیں کہ آج کتنے لوگ ساتھ آتے ہیں۔ ملتے ہیں!"
+    }
+  ],
+  "subtitle_roman": "Sirf 140 rupay aur, aur 4000 poore ho jayenge! Kal koi payment nahi aayi. Ab tak 3860 rupay jama hain. Aaj shukriya un sab ka jo saath hain. Aap ki dua hi bohat hai. Ye laptop mere online kaam ki shuruaat hai. Aaj ka goal 1500 rupay hai. Jo ho sake bhej do, chahe Rs 10 hi sahi. QR scan karo. Kal dekhte hain ki aaj kitne log saath aate hain. Milte hain!",
+  "voice_urdu_script": "صرف 140 روپے اور، اور 4000 پورے ہو جائیں گے! کل کوئی ادائیگی نہیں آئی۔ اب تک 3860 روپے جمع ہیں۔ آج شکریہ ان سب کا جو ساتھ ہیں۔ آپ کی دعا ہی بہت ہے۔ یہ لیپ ٹاپ میرے آن لائن کام کی شروعات ہے۔ آج کا ہدف 1500 روپے ہے۔ جو ہو سکے بھیج دیں، چاہے 10 روپے ہی سہی۔ کیو آر اسکین کریں۔ کل دیکھتے ہیں کہ آج کتنے لوگ ساتھ آتے ہیں۔ ملتے ہیں!",
+  "received_yesterday_total": 0,
+  "today_goal": 1500,
+  "thanked_names": []
+}
