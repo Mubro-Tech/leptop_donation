@@ -1,0 +1,10 @@
+{
+  "_note": "SAMPLE DATA ONLY",
+  "laptop_target": 120000,
+  "demo": true,
+  "tts": {
+    "provider": "edge",
+    "voice": "ur-PK-AsadNeural",
+    "rate": "-5%"
+  }
+}
