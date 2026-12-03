@@ -1,0 +1,54 @@
+{
+  "day": 4,
+  "date": "2026-12-07",
+  "hook_type": "milestone",
+  "lines": [
+    {
+      "role": "hook",
+      "roman": "Sirf 140 rupay aur, aur 4000 poore ho jayenge!",
+      "urdu": "صرف 140 روپے اور، اور 4000 پورے ہو جائیں گے!"
+    },
+    {
+      "role": "result",
+      "roman": "Kal 7 logon ne 500 rupay bheje. Ab tak 3860 rupay jama hue.",
+      "urdu": "کل 7 لوگوں نے 500 روپے بھیجے۔ اب تک 3860 روپے جمع ہوئے۔"
+    },
+    {
+      "role": "thanks",
+      "roman": "Sab se pehle shukriya Example6, Example1 aur Example2. Aur baqi sab ka bhi dil se shukriya.",
+      "urdu": "سب سے پہلے شکریہ ایگزیمپل سکس، ایگزیمپل ون اور ایگزیمپل ٹو۔ اور باقی سب کا بھی دل سے شکریہ۔"
+    },
+    {
+      "role": "purpose",
+      "roman": "Mujhe kaam ke liye laptop chahiye, taake main online kaam shuru kar sakun.",
+      "urdu": "مجھے کام کے لیے لیپ ٹاپ چاہیے، تاکہ میں آن لائن کام شروع کر سکوں۔"
+    },
+    {
+      "role": "goal",
+      "roman": "Aaj ka goal 1500 rupay hai.",
+      "urdu": "آج کا ہدف 1500 روپے ہے۔"
+    },
+    {
+      "role": "ask",
+      "roman": "Rs 10 bhi bahut hain. QR scan karo.",
+      "urdu": "10 روپے بھی بہت ہیں۔ کیو آر اسکین کریں۔"
+    },
+    {
+      "role": "teaser",
+      "roman": "Kal phir milte hain. Aap ka naam kal ki video mein aa sakta hai.",
+      "urdu": "کل پھر ملتے ہیں۔ آپ کا نام کل کی ویڈیو میں آ سکتا ہے۔"
+    }
+  ],
+  "subtitle_roman": "Sirf 140 rupay aur, aur 4000 poore ho jayenge! Kal 7 logon ne 500 rupay bheje. Ab tak 3860 rupay jama hue. Sab se pehle shukriya Example6, Example1 aur Example2. Aur baqi sab ka bhi dil se shukriya. Mujhe kaam ke liye laptop chahiye, taake main online kaam shuru kar sakun. Aaj ka goal 1500 rupay hai. Rs 10 bhi bahut hain. QR scan karo. Kal phir milte hain. Aap ka naam kal ki video mein aa sakta hai.",
+  "voice_urdu_script": "صرف 140 روپے اور، اور 4000 پورے ہو جائیں گے! کل 7 لوگوں نے 500 روپے بھیجے۔ اب تک 3860 روپے جمع ہوئے۔ سب سے پہلے شکریہ ایگزیمپل سکس، ایگزیمپل ون اور ایگزیمپل ٹو۔ اور باقی سب کا بھی دل سے شکریہ۔ مجھے کام کے لیے لیپ ٹاپ چاہیے، تاکہ میں آن لائن کام شروع کر سکوں۔ آج کا ہدف 1500 روپے ہے۔ 10 روپے بھی بہت ہیں۔ کیو آر اسکین کریں۔ کل پھر ملتے ہیں۔ آپ کا نام کل کی ویڈیو میں آ سکتا ہے۔",
+  "received_yesterday_total": 500,
+  "today_goal": 1500,
+  "thanked_names": [
+    "Example6",
+    "Example1",
+    "Example3",
+    "Example2",
+    "Example4",
+    "Example7"
+  ]
+}
