@@ -1,0 +1,63 @@
+name: Render daily video
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/days/**"
+      - "scripts/**"
+      - "data/config.json"
+      - "data/names_ur.json"
+      - "assets/**"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Day to render, YYYY-MM-DD (blank = newest day file)"
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg, fonts, Python packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-liberation
+          pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+      - name: Privacy check (public repo)
+        run: python run.py privacy
+      - name: Pick the date
+        id: pick
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          DATE="$INPUT_DATE"
+          if [ -z "$DATE" ]; then DATE="$(python run.py latest)"; fi
+          if ! echo "$DATE" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'; then echo "bad date"; exit 1; fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+      - name: Validate day file and script
+        run: python run.py validate "${{ steps.pick.outputs.date }}"
+      - name: Render video (voice + subtitles)
+        run: python run.py render "${{ steps.pick.outputs.date }}" --out out
+      - name: Show the report
+        run: cat "out/${{ steps.pick.outputs.date }}.report.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ steps.pick.outputs.date }}
+          path: out/
+          retention-days: 30
