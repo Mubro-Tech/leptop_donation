@@ -1,0 +1,49 @@
+{
+  "day": 3,
+  "date": "2026-12-06",
+  "hook_type": "record",
+  "lines": [
+    {
+      "role": "hook",
+      "roman": "Kal ka din record bana: 2000 rupay ek din mein!",
+      "urdu": "کل کا دن ریکارڈ بنا: ایک دن میں 2000 روپے!"
+    },
+    {
+      "role": "result",
+      "roman": "Kal ek shakhs ne 2000 rupay bheje. Ab tak 3360 rupay jama hue.",
+      "urdu": "کل ایک شخص نے 2000 روپے بھیجے۔ اب تک 3360 روپے جمع ہوئے۔"
+    },
+    {
+      "role": "thanks",
+      "roman": "Sab se pehle shukriya Example6.",
+      "urdu": "سب سے پہلے شکریہ ایگزیمپل سکس۔"
+    },
+    {
+      "role": "purpose",
+      "roman": "Ye laptop mere online kaam ki shuruaat hai.",
+      "urdu": "یہ لیپ ٹاپ میرے آن لائن کام کی شروعات ہے۔"
+    },
+    {
+      "role": "goal",
+      "roman": "Aaj ka goal 1500 rupay hai.",
+      "urdu": "آج کا ہدف 1500 روپے ہے۔"
+    },
+    {
+      "role": "ask",
+      "roman": "Jo ho sake bhej do, chahe Rs 10 hi sahi. QR scan karo.",
+      "urdu": "جو ہو سکے بھیج دیں، چاہے 10 روپے ہی سہی۔ کیو آر اسکین کریں۔"
+    },
+    {
+      "role": "teaser",
+      "roman": "Kal dekhte hain ki aaj kitne log saath aate hain. Milte hain!",
+      "urdu": "کل دیکھتے ہیں کہ آج کتنے لوگ ساتھ آتے ہیں۔ ملتے ہیں!"
+    }
+  ],
+  "subtitle_roman": "Kal ka din record bana: 2000 rupay ek din mein! Kal ek shakhs ne 2000 rupay bheje. Ab tak 3360 rupay jama hue. Sab se pehle shukriya Example6. Ye laptop mere online kaam ki shuruaat hai. Aaj ka goal 1500 rupay hai. Jo ho sake bhej do, chahe Rs 10 hi sahi. QR scan karo. Kal dekhte hain ki aaj kitne log saath aate hain. Milte hain!",
+  "voice_urdu_script": "کل کا دن ریکارڈ بنا: ایک دن میں 2000 روپے! کل ایک شخص نے 2000 روپے بھیجے۔ اب تک 3360 روپے جمع ہوئے۔ سب سے پہلے شکریہ ایگزیمپل سکس۔ یہ لیپ ٹاپ میرے آن لائن کام کی شروعات ہے۔ آج کا ہدف 1500 روپے ہے۔ جو ہو سکے بھیج دیں، چاہے 10 روپے ہی سہی۔ کیو آر اسکین کریں۔ کل دیکھتے ہیں کہ آج کتنے لوگ ساتھ آتے ہیں۔ ملتے ہیں!",
+  "received_yesterday_total": 2000,
+  "today_goal": 1500,
+  "thanked_names": [
+    "Example6"
+  ]
+}
