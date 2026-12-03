@@ -1,0 +1,14 @@
+{
+  "_note": "EXAMPLE ONLY",
+  "day": 3,
+  "date": "2026-12-06",
+  "currency": "PKR",
+  "today_goal": 1500,
+  "donors": [
+    {
+      "first_name": "Example6",
+      "amount": 2000,
+      "consent": true
+    }
+  ]
+}
