@@ -1,0 +1,15 @@
+{
+  "_note": "laptop_target 120000 confirmed real by Mubeen 2026-12-03. Keep demo true for test render, then set false before real Day 1.",
+  "series": "#LaptopFund",
+  "total_days": 60,
+  "laptop_target": 120000,
+  "currency": "PKR",
+  "milestone_step": 1000,
+  "cta_strip": "10, 50, 100 jitna chaho",
+  "demo": true,
+  "tts": {
+    "provider": "edge",
+    "voice": "ur-PK-AsadNeural",
+    "rate": "-5%"
+  }
+}
