@@ -9,7 +9,7 @@
   "demo": true,
   "tts": {
     "provider": "edge",
-    "voice": "ur-PK-AsadNeural",
-    "rate": "-5%"
+    "voice": "ur-IN-SalmanNeural",
+    "rate": "+0%"
   }
 }
